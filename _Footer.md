@@ -1,0 +1,1 @@
+Much of this wiki is kanged from [here](https://tg-userbot.readthedocs.io/en/latest/).
