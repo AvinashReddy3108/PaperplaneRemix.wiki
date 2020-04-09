@@ -7,6 +7,7 @@
   - [Heroku](Deploy-heroku)
 - [Configuration](Configuration)
   - [Getting your own API and HASH keys](telegram-keys)
+  - [Getting a RedisLabs database (Optional)](redis-labs)
   - [Using the config.ini file](local-config)
   - [Using environment variables (Heroku)](heroku-config)
 - [FAQs](frequently-asked-questions)
