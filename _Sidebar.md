@@ -6,6 +6,7 @@
   - [Android (Termux)](Installation-termux)
   - [Heroku](Deploy-heroku)
 - [Configuration](Configuration)
+  - [Getting your own API and HASH keys](telegram-keys)
   - [Using the config.ini file](local-config)
   - [Using environment variables (Heroku)](heroku-config)
 - [FAQs](frequently-asked-questions)
