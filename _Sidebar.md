@@ -4,7 +4,7 @@
   - [macOS](Installation-macOS)
   - [Linux](Installation-linux)
   - [Android (Termux)](Installation-termux)
-  - [Heroku](Installation-termux)
+  - [Heroku](Deploy-heroku)
 - [Configuration](Configuration)
   - [Using the config.ini file](local-config)
   - [Using environment variables (Heroku)](heroku-config)
